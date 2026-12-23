@@ -1,0 +1,17 @@
+[
+{"title":"Accepted recording and follow-up","turns":[
+[0,4,"Agent","Hello, this is Kai from Cedar Support."],
+[4,8,"Agent","May I record this call for training?"],
+[9,10,"Caller","Yes, that's fine."],
+[12,18,"Caller","My delivery didn't arrive. My phone is 202-555-0145."],
+[19,25,"Agent","I'll email you by Friday with a delivery update."]],
+"expected":["found","accepted","found"]},
+{"title":"Explicit refusal","turns":[[0,3,"Agent","Hi, my name is Dana."],[4,7,"Agent","Can we record this call?"],[8,12,"Caller","No, please do not record this."],[14,17,"Agent","Thank you for letting me know."]],
+"expected":["found","declined","review"]},
+{"title":"Unanswered request","turns":[[1,5,"Agent","May I record this conversation?"],[7,11,"Caller","Where is my invoice?"],[11,16,"Agent","I will call you tomorrow morning."]],
+"expected":["review","review","found"]},
+{"title":"Caller makes the promise","turns":[[1,4,"Caller","Hello, my name is River."],[5,11,"Caller","I will call back tomorrow."],[12,18,"Agent","I need to check the order."]],
+"expected":["review","review","review"]},
+{"title":"Uncertain speaker labels","turns":[[0,3,"Unknown","Hello, this is Mira."],[4,8,"Unknown","I'll send you the details tomorrow."]],"expected":["review","review","review"]},
+{"title":"Ambiguous answer","turns":[[0,2,"Agent","Hello, this is Arun."],[3,5,"Agent","Can I record the call?"],[6,10,"Caller","Maybe later."]],"expected":["found","review","review"]}
+]
